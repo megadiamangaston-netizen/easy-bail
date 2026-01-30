@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "525149860542",
+    "project_id": "ebailleo",
+    "storage_bucket": "ebailleo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525149860542:android:c017f02ce734cac948e4ef",
+        "android_client_info": {
+          "package_name": "com.example.e_bail_intelligent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "525149860542-1b5pe34302br6stb62s9v0d66pva8rqi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.e_bail_intelligent",
+            "certificate_hash": "cf0220f8c7e54ce46db2083a003c99139aa14bf8"
+          }
+        },
+        {
+          "client_id": "525149860542-k1smoo6j20v68mcheha1npp4haosb94q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3yEZg7UWHU_kSo3LwXPcRPMzSGkUSz2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "525149860542-k1smoo6j20v68mcheha1npp4haosb94q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "525149860542-r6rfcflf1cmlam88lmn78nivu8kn6skg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.eBailIntelligent"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ebailleo",
+          "appId": "1:525149860542:android:c017f02ce734cac948e4ef",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ebailleo",
+          "configurations": {
+            "android": "1:525149860542:android:c017f02ce734cac948e4ef",
+            "ios": "1:525149860542:ios:edc3627fe7d22c2848e4ef"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "predeploy": [],
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+
+    }
+  ]
+}
