@@ -32,8 +32,15 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
-    }
 
+        val localProperties = java.util.Properties()
+        val localPropertiesFile = rootProject.file("local.properties")
+        if (localPropertiesFile.exists()) {
+            localPropertiesFile.inputStream().use { localProperties.load(it) }
+        }
+        val mapsKey = localProperties.getProperty("google_maps_api_key") ?: ""
+        manifestPlaceholders["googleMapsApiKey"] = mapsKey
+    }
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.

@@ -10,6 +10,7 @@ import 'package:e_bail_intelligent/services/ai_property_search_service.dart';
 import 'package:e_bail_intelligent/models/propriete.dart';
 import 'package:e_bail_intelligent/utils/app_logger.dart';
 import 'package:e_bail_intelligent/constants/app_constants.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 /// Réponse IA enrichie avec métadonnées
 class SmartAIResponse {
@@ -45,10 +46,7 @@ class SmartAIOrchestrator {
   final AIPropertySearchService _propertySearchService =
       AIPropertySearchService();
 
-  static const String _geminiApiKey = String.fromEnvironment(
-    'GEMINI_API_KEY',
-    defaultValue: 'AIzaSyDp_YEIdAv4Wt_8YopD68q8VDqQ83WWJTc',
-  );
+  static final String _geminiApiKey = dotenv.env['GEMINI_API_KEY'] ?? '';
   static const String _geminiApiUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
 

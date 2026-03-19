@@ -15,7 +15,7 @@
         android:icon="@mipmap/ic_launcher"
         android:hardwareAccelerated="true">
 
-        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyD_7kY3J-gOmf7D5yK-SwlFap0TrhDp15s"/>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="${googleMapsApiKey}"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
